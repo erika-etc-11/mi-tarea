@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguridad de Redes - Protección de Infraestructura y Tráfico</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0c2461, #1e3799, #4a69bd);
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            color: #fad02e;
+        }
+        
+        h2 {
+            font-size: 1.8rem;
+            margin: 25px 0 15px;
+            color: #78e08f;
+            border-left: 4px solid #78e08f;
+            padding-left: 10px;
+        }
+        
+        h3 {
+            font-size: 1.4rem;
+            margin: 20px 0 10px;
+            color: #f8c291;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .intro {
+            font-size: 1.2rem;
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid #fad02e;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .card {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            background-color: rgba(255, 255, 255, 0.15);
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .highlight {
+            background-color: rgba(120, 224, 143, 0.2);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #78e08f;
+        }
+        
+        .conclusion {
+            background-color: rgba(250, 208, 46, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border-left: 5px solid #fad02e;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(255, 255, 255, 0.2);
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.6rem;
+            }
+            
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Seguridad de Redes</h1>
+            <p>Protección de Infraestructura y Tráfico de Red</p>
+        </header>
+        
+        <section>
+            <div class="intro">
+                <p>En la era digital actual, la seguridad de redes se ha convertido en un pilar fundamental para cualquier organización. La protección de la infraestructura de red y el tráfico que circula por ella es esencial para garantizar la confidencialidad, integridad y disponibilidad de la información.</p>
+            </div>
+            
+            <h2>Protección de Infraestructura de Red</h2>
+            <p>La infraestructura de red comprende todos los componentes físicos y lógicos que permiten la conectividad y el intercambio de información. Proteger esta infraestructura es el primer paso hacia una red segura.</p>
+            
+            <div class="content-grid">
+                <div class="card">
+                    <h3>Firewalls y Segmentación</h3>
+                    <p>Los firewalls actúan como barreras entre redes confiables y no confiables, controlando el tráfico según políticas de seguridad predefinidas.</p>
+                    <ul>
+                        <li>Firewalls de próxima generación (NGFW)</li>
+                        <li>Segmentación de red mediante VLANs</li>
+                        <li>Control de acceso basado en políticas</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>Gestión de Dispositivos</h3>
+                    <p>La seguridad de los dispositivos de red (routers, switches, puntos de acceso) es fundamental para la protección general.</p>
+                    <ul>
+                        <li>Configuración segura de dispositivos</li>
+                        <li>Actualizaciones regulares de firmware</li>
+                        <li>Autenticación robusta para administración</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>Monitorización y Detección</h3>
+                    <p>La vigilancia continua de la red permite identificar y responder rápidamente a posibles amenazas.</p>
+                    <ul>
+                        <li>Sistemas de detección de intrusiones (IDS)</li>
+                        <li>Sistemas de prevención de intrusiones (IPS)</li>
+                        <li>Análisis de logs y correlación de eventos</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="highlight">
+                <p><strong>Importante:</strong> Una infraestructura de red segura no solo protege contra amenazas externas, sino que también mitiga riesgos internos y previene la propagación de ataques dentro de la organización.</p>
+            </div>
+            
+            <h2>Protección del Tráfico de Red</h2>
+            <p>El tráfico que circula por la red contiene información valiosa que debe protegerse contra interceptación, modificación o robo.</p>
+            
+            <div class="content-grid">
+                <div class="card">
+                    <h3>Cifrado de Datos</h3>
+                    <p>El cifrado transforma la información en un formato ilegible para quienes no tienen la clave de descifrado.</p>
+                    <ul>
+                        <li>VPN (Redes Privadas Virtuales)</li>
+                        <li>Protocolos seguros (HTTPS, SSH, TLS)</li>
+                        <li>Cifrado de extremo a extremo</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>Control de Acceso</h3>
+                    <p>Garantizar que solo usuarios autorizados puedan acceder a recursos específicos de la red.</p>
+                    <ul>
+                        <li>Autenticación multifactor (MFA)</li>
+                        <li>Control de acceso basado en roles (RBAC)</li>
+                        <li>Políticas de contraseñas robustas</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>Análisis de Tráfico</h3>
+                    <p>Examinar el tráfico de red para detectar patrones sospechosos o actividades maliciosas.</p>
+                    <ul>
+                        <li>Análisis de flujo de red (NetFlow)</li>
+                        <li>Detección de anomalías</li>
+                        <li>Herramientas de forensia digital</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="highlight">
+                <p><strong>Dato clave:</strong> Según estudios recientes, más del 60% de las violaciones de datos podrían prevenirse con medidas básicas de seguridad de red como el cifrado y controles de acceso adecuados.</p>
+            </div>
+            
+            <h2>Mejores Prácticas</h2>
+            <p>Implementar un enfoque integral para la seguridad de redes requiere seguir ciertas mejores prácticas:</p>
+            
+            <div class="content-grid">
+                <div class="card">
+                    <h3>Defensa en Profundidad</h3>
+                    <p>Implementar múltiples capas de seguridad para que si una falla, otras puedan contener la amenaza.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Principio del Mínimo Privilegio</h3>
+                    <p>Otorgar a usuarios y sistemas solo los permisos necesarios para realizar sus funciones.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Actualizaciones Continuas</h3>
+                    <p>Mantener todos los sistemas y software actualizados con los últimos parches de seguridad.</p>
+                </div>
+            </div>
+            
+            <div class="conclusion">
+                <h2>Conclusión</h2>
+                <p>La seguridad de redes es un proceso continuo que requiere atención constante y adaptación a las amenazas emergentes. La protección tanto de la infraestructura como del tráfico de red es esencial para mantener la integridad, confidencialidad y disponibilidad de los sistemas de información en cualquier organización. Implementar medidas proactivas y reactivas, junto con una cultura de seguridad sólida, son elementos clave para construir y mantener redes resistentes frente a las crecientes ciberamenazas.</p>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Página informativa sobre Seguridad de Redes - Protección de Infraestructura y Tráfico</p>
+            <p>© 2023 - Información actualizada sobre ciberseguridad</p>
+        </footer>
+    </div>
+</body>
+</html>
